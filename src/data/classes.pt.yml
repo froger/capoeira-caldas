@@ -35,7 +35,7 @@ programs:
         label: "Ritmo e Musicalidade"
       - icon: "🤝"
         label: "Comunidade"
-    schedule_note: "Segunda, Quinta, Sabado
+    schedule_note: "Segunda, Quinta, Sabado"
     equipment:
       - "Roupa confortável"
       - "Garrafa de água"
