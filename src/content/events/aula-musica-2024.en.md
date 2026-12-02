@@ -1,6 +1,6 @@
 ---
-title: "Music and Capoeira"
-description: "Join us for a shared cultural experience!"
+title: "SABORES DO BRASIL"
+description: "Join us for a shared cultural experience! Capoeira, Music and Food."
 locale: en
 date: 2024-06-09
 location: "Horta do Pé Descalço, Caldas da Rainha"
